@@ -1,7 +1,7 @@
 Before compiling Ghost you **must** have already set-up ghost to be run from source so follow the steps [here](https://github.com/ghostselfbot/ghost/wiki/1.-Installation). You will also require pyinstaller which is part of `requirements.txt`. Once you're ready, follow the steps below on how to compile Ghost!
 
 ### 1. Activate your virtual environment
-You will need to work inside your virtual environment to insure pyinstaller uses the correctly libraries.  
+You will need to work inside your virtual environment to insure pyinstaller uses the correct libraries.  
 
 **Windows**
 ```bash
