@@ -96,14 +96,16 @@ This is the bot controller, if you want to restart the bot or interact with the 
 > This starts the bot without the GUI.  
 
 **`stop()`**
-> This stops the bot safely.
-> [!WARNING]
-> This method does not interact with the GUI so some components may break!
+> This stops the bot safely.  
+
+> [!WARNING]  
+> This method does not interact with the GUI so some components may break!  
 
 **`restart()`**
-> This restarts the bot safely.
-> [!WARNING]
-> This method does not interact with the GUI so some components may break!
+> This restarts the bot safely.  
+
+> [!WARNING]  
+> This method does not interact with the GUI so some components may break!  
 
 **`await setup_webhooks(checks=True)`**
 > This creates a dedicated server for webhooks and creates channels and webhooks.  
@@ -135,3 +137,95 @@ This is the bot controller, if you want to restart the bot or interact with the 
 
 **`get_latency()`**
 > Returns the bot's latency.
+
+--- 
+
+### `console`
+This method is used for printing to the terminal/console.
+
+**`print_cmd(text)`**
+> Logs a command with prefix CMD
+
+**`print_info(text)`**
+> Logs info with prefix INFO
+
+**`print_success(text)`**
+> Logs success with prefix SUCCESS
+
+**`print_error(text)`**
+> Logs error with prefix ERROR
+
+**`print_warning(text)`**
+> Logs warning with prefix WARNING
+
+**`print_cli(text)`**
+> Logs cli with prefix CLI
+
+**`print_rpc(text)`**
+> Logs rpc with prefix RPC
+
+**`print_sniper(sniper, title, description, success=True)`**
+> Logs sniper specific information  
+> Success is whether or not the sniper succeeded  
+
+--- 
+
+### `cmdhelper`
+This method is a general helper for commands.
+
+**`format_time(seconds, short_form=True)`**
+> Formats seconds into a more human readable time form.  
+
+**`remove_emojis(text)`**
+> Removes emojis, symbols etc.  
+
+**`generate_help_pages(bot, cog_name)`**
+> Generates a help page for a specific cog.  
+
+**`await rich_embed(ctx, embed)`**
+> This sends an embed to the rich embed webhook set in config and automatically forwards the message to the context channel.  
+
+**`await send_message(ctx, embed_obj: dict, extra_title="", extra_message="", delete_after=None)`**
+> This is used instead of `ctx.send` and takes an embed object and sends it either with codeblocks, images or rich embeds depending on whats set in the config.  
+> `extra_title` is put in the same codeblock next to the title  
+> `extra_message` is sent as a regular plain text message after everything  
+> `delete_after` deletes the message after a set number of seconds. If set to `None` it uses the default auto delete delay, if set to `False` its disabled.  
+
+**`await send_error_message(ctx, error_text)`**
+> Uses `send_message` with preset for error messages.  
+
+--- 
+
+### `files`
+This method is used to interact with the data files used by Ghost.
+
+**`resource_path(relative_path)`**
+> Use this when accessing resources that are going to be compiled with Ghost.  
+
+**`get_application_support()`**
+> Returns the application support/appdata/.config path.  
+
+**`get_data_path()`**
+> Returns the `data/` folder path.  
+
+**`get_cache_path()`**
+> Returns the `cache/` folder path.  
+
+**`get_themes_path()`**
+> Returns the `themes/` folder path.  
+
+**`get_scripts_path()`**
+> Returns the `scripts/` folder path.  
+
+**`get_config_path()`**
+> Returns the `config.json` file path.  
+
+**`get_theme_path(theme_name)`**
+> Returns the file path to the given theme_name.  
+
+**`open_path_in_explorer(path)`**
+> Opens a given path in the default file explorer.  
+
+**`open_file_in_editor(file_path)`**
+> Opens a given file in the default text editor.  
+
