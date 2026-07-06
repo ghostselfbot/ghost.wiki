@@ -7,13 +7,13 @@ Ghost is a powerful and customisable Discord selfbot designed to enhance user ex
 > ```bash
 > git clone https://github.com/ghostselfbot/ghost
 > cd ghost
-> python3 -m venv .venv      # create venv (requires Python 3.10+)
+> python3 -m venv .venv      # create venv (requires Python 3.10-3.13)
 > source .venv/bin/activate  # or on Windows: .\.venv\Scripts\activate
 > pip install -r requirements.txt
 > python3 ghost.py
 > ```
 > Follow [this guide](https://gist.github.com/bennyscripts/49ecc1eade1796ee1d7cad9d165ffe67) on how to get your account token!  
-> _Ghost requires Python 3.10+_
+> _Ghost requires Python 3.10-3.13_
 
 > | ![CleanShot 2025-05-16 at 9  36 19@2x](https://github.com/user-attachments/assets/570fc27d-5a30-4dfa-8644-0aed5d2a818a) | ![CleanShot 2025-05-16 at 9  36 35@2x](https://github.com/user-attachments/assets/e0a3350d-a5d9-4521-a964-014000d4fd6b) |
 > |---|---|
