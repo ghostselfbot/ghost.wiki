@@ -3,8 +3,6 @@
 >
 > While AI assisted with the writing, structure and editing, the timeline, events and behind-the-scenes information were provided and verified by **Benny**, Ghost's founder and current maintainer. Public milestones, such as release dates, have also been cross-referenced with GitHub where applicable.
 
-# History
-
 Ghost's story actually begins before Ghost itself existed.
 
 Back in **2020**, Benny was introduced to Discord selfbots by a friend. Curious about how they worked, he purchased **Nighty**, one of the most popular selfbots at the time. It didn't take long before curiosity turned into wanting to build one himself. After experimenting with `discord.py`, he realised that creating a selfbot wasn't nearly as complicated as it first appeared, so he began writing his own from scratch in Python. It became a way to learn Discord development while creating something fun at the same time.
