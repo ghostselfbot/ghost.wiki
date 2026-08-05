@@ -8,9 +8,9 @@
 pkg up
 ``` 
 
-2. Install required packages to fix `psutil` and `Pillow`
+2. Install required packages
 ```
-pkg install python-psutil libjpeg-turbo
+pkg install python-psutil python-tkinter libjpeg-turbo
 ```
 
 3. Clone Ghost's repo
