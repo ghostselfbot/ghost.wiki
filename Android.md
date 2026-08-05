@@ -1,5 +1,5 @@
 > [!WARNING]
-> Ghost **does not** officially support Android. Please do not expect every feature to work or for patches to be made specifically to fix Android related bugs. The following guide will show you how to get Ghost running through Termux from source code.
+> Ghost **does not** officially support Android. Please do not expect every feature to work or for patches to be made specifically to fix Android related bugs and support to be given. The following guide will show you how to get Ghost running through Termux from source code. This method of running Ghost is not entirely reliable and you will encounter bugs and commands not working.
 
 
 ## Setup
