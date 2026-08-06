@@ -13,9 +13,13 @@ pkg up
 pkg install python-psutil python-tkinter libjpeg-turbo
 ```
 
-3. Clone Ghost's repo
+3. Clone Ghost's repo then cd into the new dir
 ```
 git clone https://github.com/ghostselfbot/ghost
+```
+
+```
+cd ghost
 ```
 
 4. Remove `psutil` from `requirements.txt`
